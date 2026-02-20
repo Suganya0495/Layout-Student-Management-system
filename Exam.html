@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EduLink Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="CSS/Exam.css">
+<!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="Home.html">EduLink</a>
+<ul class="navbar-nav ms-auto align-items-center">
+      <li class="nav-item"><a class="nav-link" href="Admin.html">Dashboard</a></li>
+      <li class="nav-item"><a class="nav-link" href="Teacher.html">Teachers</a></li>
+      <li class="nav-item"><a class="nav-link" href="Student.html">Students</a></li>
+      <li class="nav-item"><a class="nav-link" href="Attendance.html">Attendance</a></li>
+      <li class="nav-item"><a class="nav-link active fw-bold" href="Exam.html">Exams & Result</a></li>
+      <li class="nav-item"><a class="nav-link" href="Fees.html">Fees</a></li>
+      <li class="nav-item"><a class="nav-link" href="Settings.html">Settings</a></li>
+      <li class="nav-item ms-2">
+        <a class="btn btn-primary btn-sm" href="Login.html">Login</a>
+      </li></ul></div>
+</nav>
+<div class="container mt-5 mb-5">
+    <!-- Header -->
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="fw-bold">Exams & Results</h4>
+    <button class="btn btn-outline-secondary btn-sm">Create Exam</button>
+  </div>
+ <!-- Tabs -->
+  <ul class="nav nav-tabs mb-3">
+    <li class="nav-item">
+      <a class="nav-link active" href="#">Upcoming Exams</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#">Past Exams</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#">Results</a>
+    </li>
+  </ul><!-- Results Title -->
+  <h6 class="fw-semibold mb-2">Results</h6>
+<!-- Results Table -->
+  <div class="results-card">
+    <div class="table-responsive">
+      <table class="table table-bordered mb-0 align-middle">
+        <thead>
+          <tr>
+            <th>Subject</th>
+            <th>Marks Obtained</th>
+            <th>Total Marks</th>
+            <th>Grade</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Mathematics</td>
+            <td>85</td>
+            <td>100</td>
+            <td>A</td>
+          </tr>
+          <tr>
+            <td>Science</td>
+            <td>78</td>
+            <td>100</td>
+            <td>B+</td>
+          </tr>
+          <tr>
+            <td>English</td>
+            <td>92</td>
+            <td>100</td>
+            <td>A+</td>
+          </tr>
+          <tr>
+            <td>Social Studies</td>
+            <td>88</td>
+            <td>100</td>
+            <td>A</td>
+          </tr>
+          <tr>
+            <td>Computer Science</td>
+            <td>95</td>
+            <td>100</td>
+            <td>A+</td>
+          </tr></tbody></table></div></div>
+<!-- Summary -->
+  <div class="mt-2 text-muted" style="font-size: 14px;">
+    Total Marks: <strong>438 / 500</strong> | Grade: <strong>A</strong>
+  </div></div>
+<!-- FOOTER -->
+<footer class="footer text-center">
+  <div class="container">
+    <div class="mb-2">
+      <a href="#">About Us</a>
+      <a href="#">Contact</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+    </div>
+<div class="mb-2">
+      <i class="bi bi-twitter me-2"></i>
+      <i class="bi bi-facebook me-2"></i>
+      <i class="bi bi-instagram"></i>
+    </div>
+<small>©2024 EduLink. All rights reserved.</small>
+  </div></footer>
+</body>
+</html>

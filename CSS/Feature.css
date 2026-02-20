@@ -1,0 +1,55 @@
+ body {
+            font-family: 'Inter', sans-serif;}
+ .navbar-brand span {
+      font-weight: 700;
+      color: #2b2bff;
+    }
+    .login-btn {
+      background-color: #2b2bff;
+      color: #fff;
+      border-radius: 6px;
+      padding: 6px 16px;
+    }
+    .login-btn:hover {
+      background-color: #1a1ad9;
+      color: #fff;
+    }
+.footer {
+      background-color: #54789a; /* same blue tone */
+      color: #fff;
+      padding: 40px 0 20px;
+    }
+    .footer a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 20px;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .social-icons a {
+      margin: 0 10px;
+      font-size: 18px;
+    }  
+
+     .features-section {
+      padding: 50px 0;
+    }
+    .features-section h4 {
+      font-weight: 600;
+    }
+    .features-section h6 {
+      font-weight: 600;
+      margin-top: 24px;
+    }
+    .features-section p {
+      color: #555;
+      line-height: 1.7;
+      max-width: 1000px;
+      margin-bottom: 0;
+    }
+    .features-section .intro {
+      font-size: 14px;
+      color: #6c757d;
+      max-width: 1000px;
+    }

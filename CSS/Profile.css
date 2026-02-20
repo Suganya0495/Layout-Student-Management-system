@@ -1,0 +1,46 @@
+body {
+      background-color: #f8f9fa;
+      font-family: 'Inter', sans-serif;
+    }
+/* FOOTER */
+    .footer {
+      background-color: #54789a;
+      color: #fff;
+      padding: 30px 0 15px;
+      margin-top: 60px;
+    }
+
+    .footer a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+.profile-card {
+      max-width: 700px;
+      margin: 40px auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    }
+
+    .section-title {
+      font-weight: 600;
+      margin-top: 25px;
+      margin-bottom: 15px;
+    }
+
+    .btn-dark-blue {
+      background-color: #0b3b66;
+      color: #fff;
+      border: none;
+    }
+
+    .btn-dark-blue:hover {
+      background-color: #092f52;
+    }    

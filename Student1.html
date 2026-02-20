@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Dashboard</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="CSS/Student1.css">
+ </head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white">
+  <div class="container">
+    <a class="navbar-brand fw-semibold" href="#">EduLink</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+<div id="nav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+        <li class="nav-item"><a class="nav-link active fw-bold" href="Student1.html">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="Attendance2.html">Attendance</a></li>
+        <li class="nav-item"><a class="nav-link" href="Result.html">Result</a></li>
+        <li class="nav-item"><a class="nav-link" href="Fees1.html">Fees</a></li>
+        <li class="nav-item"><a class="nav-link" href="Profile1.html">Profile</a></li>
+        <li class="nav-item">
+          <a class="btn btn-primary btn-sm" href="Login.html">Login</a>
+        </li></ul></div></div>
+</nav>
+<div class="container py-5">
+<!-- TITLE -->
+  <h3 class="fw-semibold">Student Dashboard</h3>
+  <p class="text-muted">Welcome back, Sarah! Here's a summary of your academic progress.</p>
+<!-- SUMMARY CARDS -->
+  <div class="row g-3 mt-3">
+<div class="col-md-4">
+      <div class="summary-card">
+        <div class="small text-muted">Attendance</div>
+        <div class="summary-value">92%</div>
+        <div class="positive small">+2%</div>
+      </div></div>
+<div class="col-md-4">
+      <div class="summary-card">
+        <div class="small text-muted">Overall Grade</div>
+        <div class="summary-value">A</div>
+        <div class="negative small">-1%</div>
+      </div> </div>
+<div class="col-md-4">
+      <div class="summary-card">
+        <div class="small text-muted">Fees Due</div>
+        <div class="summary-value">$0</div>
+        <div class="neutral small">0%</div>
+      </div></div></div>
+<!-- QUICK ACTIONS -->
+  <div class="section-title">Quick Actions</div>
+  <div class="d-flex gap-2">
+    <button class="btn btn-primary btn-sm">View Attendance</button>
+    <button class="btn btn-light border btn-sm">View Results</button>
+  </div>
+ <!-- ACADEMIC OVERVIEW -->
+  <div class="section-title">Academic Overview</div>
+<!-- Attendance -->
+ <a href="Attendance2.html" style="text-decoration: none;"> <div class="row align-items-center overview-item">
+    <div class="col-md-7">
+      <div class="small text-muted">Attendance</div>
+      <div class="fw-semibold">Attendance Percentage</div>
+      <p class="text-muted small">Your attendance rate is currently at 92%. Keep up the good work!</p>
+    </div>
+    <div class="col-md-5">
+      <img src="images/Student1.jpg" class="overview-img">
+    </div></div></a>
+<!-- Grades -->
+ <a href="Mark.html" style="text-decoration: none;"> <div class="row align-items-center overview-item">
+    <div class="col-md-7">
+      <div class="small text-muted">Grades</div>
+      <div class="fw-semibold">Exam Results and Grades</div>
+      <p class="text-muted small">Check your latest exam results and grades for all your courses.</p>
+    </div>
+    <div class="col-md-5">
+      <img src="images/Student2.jpg" class="overview-img">
+    </div></div></a>
+<!-- Fees -->
+  <a href="Fees.html" style="text-decoration: none;"><div class="row align-items-center overview-item">
+    <div class="col-md-7">
+      <div class="small text-muted">Fees</div>
+      <div class="fw-semibold">Fee Payment Status</div>
+      <p class="text-muted small">Your fee payment status is up to date. No outstanding fees.</p>
+    </div>
+    <div class="col-md-5">
+      <img src="images/Student3.jpg" class="overview-img">
+    </div></div></a>
+  <!-- Report -->
+ <a href="Report.html" style="text-decoration: none;"> <div class="row align-items-center overview-item">
+    <div class="col-md-7">
+      <div class="small text-muted">Report Card</div>
+      <div class="fw-semibold">Download Report Card</div>
+      <p class="text-muted small">Download your latest report card for a detailed overview of your academic performance.</p>
+    </div>
+    <div class="col-md-5">
+      <img src="images/Student4.jpg" class="overview-img">
+    </div></div></a>
+<!-- PROFILE MANAGEMENT -->
+ <a href="Profile1.html" style="text-decoration: none;"> <div class="section-title">Profile Management</div>
+ <div class="row align-items-center overview-item">
+    <div class="col-md-7">
+      <div class="fw-semibold">Update Personal Profile</div>
+      <p class="text-muted small">Keep your personal information current by updating your profile.</p>
+    </div>
+    <div class="col-md-5">
+      <img src="images/Student5.jpg" class="overview-img">
+    </div></div></div></a>
+ <!-- FOOTER -->
+<footer class="footer text-center">
+  <div class="container">
+    <div class="mb-2">
+      <a href="#">About Us</a>
+      <a href="#">Contact</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+    </div>
+<div class="mb-2">
+      <i class="bi bi-twitter me-2"></i>
+      <i class="bi bi-facebook me-2"></i>
+      <i class="bi bi-instagram"></i>
+    </div>
+<small>©2024 EduLink. All rights reserved.</small>
+  </div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EduLink Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="CSS/Attendance.css">
+<!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="Home.html">EduLink</a>
+<ul class="navbar-nav ms-auto align-items-center">
+      <li class="nav-item"><a class="nav-link" href="Admin.html">Dashboard</a></li>
+      <li class="nav-item"><a class="nav-link" href="Teacher.html">Teachers</a></li>
+      <li class="nav-item"><a class="nav-link" href="Student.html">Students</a></li>
+      <li class="nav-item"><a class="nav-link active fw-bold" href="Attendance.html">Attendance</a></li>
+      <li class="nav-item"><a class="nav-link" href="Exam.html">Exams & Result</a></li>
+      <li class="nav-item"><a class="nav-link" href="Fees.html">Fees</a></li>
+      <li class="nav-item"><a class="nav-link" href="Settings.html">Settings</a></li>
+      <li class="nav-item ms-2">
+        <a class="btn btn-primary btn-sm" href="Login.html">Login</a>
+      </li></ul></div>
+</nav>
+<div class="container mt-5 mb-5">
+<!-- Page Title -->
+  <h4 class="fw-bold mb-4">Attendance Management</h4>
+<!-- Filters -->
+  <div class="mb-3">
+    <label class="form-label">Class</label>
+    <select class="form-select">
+      <option selected>Select Class</option>
+      <option>10th A</option>
+      <option>10th B</option>
+      <option>11th A</option>
+    </select>
+  </div>
+<div class="mb-4">
+    <label class="form-label">Date</label>
+    <input type="date" class="form-control">
+  </div>
+<!-- Attendance Table -->
+  <div class="attendance-card">
+    <div class="table-responsive">
+      <table class="table table-bordered mb-0 align-middle">
+        <thead>
+          <tr>
+            <th>Student Name</th>
+            <th>Roll Number</th>
+            <th class="text-center">Attendance</th>
+          </tr></thead><tbody>
+          <tr>
+            <td>Liam Harper</td>
+            <td>101</td>
+            <td class="text-center"><input type="checkbox"></td>
+          </tr>
+          <tr>
+            <td>Olivia Bennett</td>
+            <td>102</td>
+            <td class="text-center"><input type="checkbox"></td>
+          </tr>
+          <tr>
+            <td>Noah Carter</td>
+            <td>103</td>
+            <td class="text-center"><input type="checkbox"></td>
+          </tr>
+          <tr>
+            <td>Emma Hayes</td>
+            <td>104</td>
+            <td class="text-center"><input type="checkbox"></td>
+          </tr>
+          <tr>
+            <td>Jackson Reed</td>
+            <td>105</td>
+            <td class="text-center"><input type="checkbox"></td>
+          </tr>
+          <tr>
+            <td>Ava Morgan</td>
+            <td>106</td>
+            <td class="text-center"><input type="checkbox"></td>
+          </tr>
+          <tr>
+            <td>Aiden Foster</td>
+            <td>107</td>
+            <td class="text-center"><input type="checkbox"></td>
+          </tr>
+          <tr>
+            <td>Chloe Parker</td>
+            <td>108</td>
+            <td class="text-center"><input type="checkbox"></td>
+          </tr>
+          <tr>
+            <td>Lucas Wright</td>
+            <td>109</td>
+            <td class="text-center"><input type="checkbox"></td>
+          </tr>
+          <tr>
+            <td>Sophia Evans</td>
+            <td>110</td>
+            <td class="text-center"><input type="checkbox"></td>
+          </tr></tbody></table></div></div>
+<!-- Save Button -->
+  <div class="text-end mt-3">
+    <button class="btn btn-primary btn-sm">Save Attendance</button>
+  </div></div>
+<!-- FOOTER -->
+<footer class="footer text-center">
+  <div class="container">
+    <div class="mb-2">
+      <a href="#">About Us</a>
+      <a href="#">Contact</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+    </div>
+<div class="mb-2">
+      <i class="bi bi-twitter me-2"></i>
+      <i class="bi bi-facebook me-2"></i>
+      <i class="bi bi-instagram"></i>
+    </div>
+<small>©2024 EduLink. All rights reserved.</small>
+  </div></footer>
+</body>
+</html>
